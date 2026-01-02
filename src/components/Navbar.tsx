@@ -47,14 +47,14 @@ const Navbar = () => {
 
       {/* Sidebar */}
       <div
-        className={`h-dvh w-60 sm:hidden bg-purple-500 fixed top-0 right-0 m-auto flex flex-col gap-2.5 py-20 px-5 text-white transform transition-transform duration-300 ease-in-out ${
+        className={`h-dvh w-60 sm:hidden bg-blue-900 z-10  space-y-2 fixed top-0 right-0 m-auto flex flex-col gap-2.5 py-40 px-5 text-white transform transition-transform duration-300 ease-in-out ${
           sidebar ? "translate-x-0" : "translate-x-full"
         }`}
       >
         <Image
           src={asset.close_icon}
           alt="close icon"
-          className="absolute top-10 right-10"
+          className="absolute top-6 right-3"
           onClick={() => {
             setSidebar(false);
             console.log(sidebar);
